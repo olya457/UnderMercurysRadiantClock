@@ -1,4 +1,4 @@
-package com.undermercurysradiantclock
+package mercur.mercury.radiant.clock;
 
 import android.app.Application
 import com.facebook.react.PackageList

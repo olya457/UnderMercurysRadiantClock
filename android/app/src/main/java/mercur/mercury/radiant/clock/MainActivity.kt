@@ -1,4 +1,5 @@
-package com.undermercurysradiantclock
+package mercur.mercury.radiant.clock;
+
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
